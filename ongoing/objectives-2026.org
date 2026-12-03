@@ -13,6 +13,8 @@
 6. Practical Common Lisp (15/06/2026)
 7. Autocracy, Inc (20/06/2026)
 8. Por Dentro do Chega (10/08/2026)
+9. Damned Lies and Statistics (03/12/2026)
+
 * Do leetcode challenges & advent of code
 * Do more house chores
 ** Ironing
